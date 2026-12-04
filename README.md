@@ -23,7 +23,6 @@ around Cardano tooling and Czech fintech and data utilities.
 
 **WordPress**
 
-- [linkyra-wp](https://github.com/gildor853/linkyra-wp): WordPress plugin for Linkyra: show your link-in-bio page with a block or shortcode, add posts as links and see its stats on the dashboard.
 
 **Security / research**
 
